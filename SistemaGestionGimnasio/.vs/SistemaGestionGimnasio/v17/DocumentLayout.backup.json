@@ -1,0 +1,231 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{30D2F29C-C679-4D60-AD34-52C5AE73E303}|SistemaGestionGimnasio.csproj|c:\\users\\alumnos\\documents\\tp_2026-2 dereck sosa\\tcp_2026_02_p2\\proyecto\\sistemagestiongimnasio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30D2F29C-C679-4D60-AD34-52C5AE73E303}|SistemaGestionGimnasio.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30D2F29C-C679-4D60-AD34-52C5AE73E303}|SistemaGestionGimnasio.csproj|c:\\users\\alumnos\\documents\\tp_2026-2 dereck sosa\\tcp_2026_02_p2\\proyecto\\sistemagestiongimnasio\\servicios\\asignadorrutinas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30D2F29C-C679-4D60-AD34-52C5AE73E303}|SistemaGestionGimnasio.csproj|solutionrelative:servicios\\asignadorrutinas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30D2F29C-C679-4D60-AD34-52C5AE73E303}|SistemaGestionGimnasio.csproj|c:\\users\\alumnos\\documents\\tp_2026-2 dereck sosa\\tcp_2026_02_p2\\proyecto\\sistemagestiongimnasio\\modelos\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30D2F29C-C679-4D60-AD34-52C5AE73E303}|SistemaGestionGimnasio.csproj|solutionrelative:modelos\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30D2F29C-C679-4D60-AD34-52C5AE73E303}|SistemaGestionGimnasio.csproj|c:\\users\\alumnos\\documents\\tp_2026-2 dereck sosa\\tcp_2026_02_p2\\proyecto\\sistemagestiongimnasio\\modelos\\rutina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30D2F29C-C679-4D60-AD34-52C5AE73E303}|SistemaGestionGimnasio.csproj|solutionrelative:modelos\\rutina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30D2F29C-C679-4D60-AD34-52C5AE73E303}|SistemaGestionGimnasio.csproj|c:\\users\\alumnos\\documents\\tp_2026-2 dereck sosa\\tcp_2026_02_p2\\proyecto\\sistemagestiongimnasio\\modelos\\entrenador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30D2F29C-C679-4D60-AD34-52C5AE73E303}|SistemaGestionGimnasio.csproj|solutionrelative:modelos\\entrenador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30D2F29C-C679-4D60-AD34-52C5AE73E303}|SistemaGestionGimnasio.csproj|c:\\users\\alumnos\\documents\\tp_2026-2 dereck sosa\\tcp_2026_02_p2\\proyecto\\sistemagestiongimnasio\\modelos\\ejercicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30D2F29C-C679-4D60-AD34-52C5AE73E303}|SistemaGestionGimnasio.csproj|solutionrelative:modelos\\ejercicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30D2F29C-C679-4D60-AD34-52C5AE73E303}|SistemaGestionGimnasio.csproj|c:\\users\\alumnos\\documents\\tp_2026-2 dereck sosa\\tcp_2026_02_p2\\proyecto\\sistemagestiongimnasio\\gestores\\gestorusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30D2F29C-C679-4D60-AD34-52C5AE73E303}|SistemaGestionGimnasio.csproj|solutionrelative:gestores\\gestorusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30D2F29C-C679-4D60-AD34-52C5AE73E303}|SistemaGestionGimnasio.csproj|c:\\users\\alumnos\\documents\\tp_2026-2 dereck sosa\\tcp_2026_02_p2\\proyecto\\sistemagestiongimnasio\\gestores\\gestorrutinas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30D2F29C-C679-4D60-AD34-52C5AE73E303}|SistemaGestionGimnasio.csproj|solutionrelative:gestores\\gestorrutinas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30D2F29C-C679-4D60-AD34-52C5AE73E303}|SistemaGestionGimnasio.csproj|c:\\users\\alumnos\\documents\\tp_2026-2 dereck sosa\\tcp_2026_02_p2\\proyecto\\sistemagestiongimnasio\\gestores\\gestorentrenadores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30D2F29C-C679-4D60-AD34-52C5AE73E303}|SistemaGestionGimnasio.csproj|solutionrelative:gestores\\gestorentrenadores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DB690E-4FAB-4D41-88D0-E652BC81A4CE}|..\\SistemaGestionGimnasio.Test\\SistemaGestionGimnasio.Test.csproj|c:\\users\\alumnos\\documents\\tp_2026-2 dereck sosa\\tcp_2026_02_p2\\proyecto\\sistemagestiongimnasio.test\\asignadorrutinatest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DB690E-4FAB-4D41-88D0-E652BC81A4CE}|..\\SistemaGestionGimnasio.Test\\SistemaGestionGimnasio.Test.csproj|c:\\users\\alumnos\\documents\\tp_2026-2 dereck sosa\\tcp_2026_02_p2\\proyecto\\sistemagestiongimnasio.test\\entrenadortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DB690E-4FAB-4D41-88D0-E652BC81A4CE}|..\\SistemaGestionGimnasio.Test\\SistemaGestionGimnasio.Test.csproj|c:\\users\\alumnos\\documents\\tp_2026-2 dereck sosa\\tcp_2026_02_p2\\proyecto\\sistemagestiongimnasio.test\\rutinatests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DB690E-4FAB-4D41-88D0-E652BC81A4CE}|..\\SistemaGestionGimnasio.Test\\SistemaGestionGimnasio.Test.csproj|c:\\users\\alumnos\\documents\\tp_2026-2 dereck sosa\\tcp_2026_02_p2\\proyecto\\sistemagestiongimnasio.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AsignadorRutinaTest.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio.Test\\AsignadorRutinaTest.cs",
+              "RelativeDocumentMoniker": "..\\SistemaGestionGimnasio.Test\\AsignadorRutinaTest.cs",
+              "ToolTip": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio.Test\\AsignadorRutinaTest.cs",
+              "RelativeToolTip": "..\\SistemaGestionGimnasio.Test\\AsignadorRutinaTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T16:01:18.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EntrenadorTests.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio.Test\\EntrenadorTests.cs",
+              "RelativeDocumentMoniker": "..\\SistemaGestionGimnasio.Test\\EntrenadorTests.cs",
+              "ToolTip": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio.Test\\EntrenadorTests.cs",
+              "RelativeToolTip": "..\\SistemaGestionGimnasio.Test\\EntrenadorTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T15:54:58.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RutinaTests.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio.Test\\RutinaTests.cs",
+              "RelativeDocumentMoniker": "..\\SistemaGestionGimnasio.Test\\RutinaTests.cs",
+              "ToolTip": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio.Test\\RutinaTests.cs",
+              "RelativeToolTip": "..\\SistemaGestionGimnasio.Test\\RutinaTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T15:43:22.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio.Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "..\\SistemaGestionGimnasio.Test\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio.Test\\UnitTest1.cs",
+              "RelativeToolTip": "..\\SistemaGestionGimnasio.Test\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T15:27:55.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAEkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T16:30:41.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AsignadorRutinas.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio\\Servicios\\AsignadorRutinas.cs",
+              "RelativeDocumentMoniker": "Servicios\\AsignadorRutinas.cs",
+              "ToolTip": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio\\Servicios\\AsignadorRutinas.cs",
+              "RelativeToolTip": "Servicios\\AsignadorRutinas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T16:27:11.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GestorUsuarios.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio\\Gestores\\GestorUsuarios.cs",
+              "RelativeDocumentMoniker": "Gestores\\GestorUsuarios.cs",
+              "ToolTip": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio\\Gestores\\GestorUsuarios.cs",
+              "RelativeToolTip": "Gestores\\GestorUsuarios.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T16:22:53.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GestorEntrenadores.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio\\Gestores\\GestorEntrenadores.cs",
+              "RelativeDocumentMoniker": "Gestores\\GestorEntrenadores.cs",
+              "ToolTip": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio\\Gestores\\GestorEntrenadores.cs",
+              "RelativeToolTip": "Gestores\\GestorEntrenadores.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T16:18:38.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GestorRutinas.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio\\Gestores\\GestorRutinas.cs",
+              "RelativeDocumentMoniker": "Gestores\\GestorRutinas.cs",
+              "ToolTip": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio\\Gestores\\GestorRutinas.cs",
+              "RelativeToolTip": "Gestores\\GestorRutinas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T16:12:37.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Entrenador.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio\\Modelos\\Entrenador.cs",
+              "RelativeDocumentMoniker": "Modelos\\Entrenador.cs",
+              "ToolTip": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio\\Modelos\\Entrenador.cs",
+              "RelativeToolTip": "Modelos\\Entrenador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T16:06:01.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Ejercicio.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio\\Modelos\\Ejercicio.cs",
+              "RelativeDocumentMoniker": "Modelos\\Ejercicio.cs",
+              "ToolTip": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio\\Modelos\\Ejercicio.cs",
+              "RelativeToolTip": "Modelos\\Ejercicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T16:03:36.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Rutina.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio\\Modelos\\Rutina.cs",
+              "RelativeDocumentMoniker": "Modelos\\Rutina.cs",
+              "ToolTip": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio\\Modelos\\Rutina.cs",
+              "RelativeToolTip": "Modelos\\Rutina.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T15:58:22.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio\\Modelos\\Usuario.cs",
+              "RelativeDocumentMoniker": "Modelos\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Alumnos\\Documents\\TP_2026-2 Dereck Sosa\\TCP_2026_02_P2\\Proyecto\\SistemaGestionGimnasio\\Modelos\\Usuario.cs",
+              "RelativeToolTip": "Modelos\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T15:52:05.219Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
